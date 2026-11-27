@@ -317,3 +317,7 @@ SELECT * FROM compra_produto;
 
 -- 10. Testar tabela pagamento
 SELECT * FROM pagamento;
+
+
+--7
+
